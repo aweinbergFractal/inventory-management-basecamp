@@ -102,18 +102,18 @@ export default {
 
 <style scoped>
 .filters-bar {
-  background: #f8fafc;
+  background: #f1f5f9;
   border-bottom: 1px solid #e2e8f0;
-  padding: 0.75rem 0;
+  padding: 0.625rem 0;
   position: sticky;
-  top: 70px;
+  top: 0;
   z-index: 90;
 }
 
 .filters-container {
-  max-width: 1600px;
+  max-width: 1400px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 1.75rem;
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -122,34 +122,38 @@ export default {
 .filters-grid {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.875rem;
   flex: 1;
+  flex-wrap: wrap;
 }
 
 .filter-group {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.4rem;
 }
 
 .filter-group label {
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
   font-weight: 600;
   color: #64748b;
   white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
 
 .filter-select {
-  padding: 0.4rem 0.75rem;
-  border: 1px solid #cbd5e1;
+  padding: 0.35rem 0.625rem;
+  border: 1px solid #e2e8f0;
   border-radius: 6px;
-  font-size: 0.813rem;
+  font-size: 0.8125rem;
   color: #0f172a;
   background: white;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: border-color 0.15s, box-shadow 0.15s;
   font-weight: 500;
-  min-width: 140px;
+  min-width: 130px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
 }
 
 .filter-select:hover {
@@ -158,22 +162,23 @@ export default {
 
 .filter-select:focus {
   outline: none;
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
 }
 
 .reset-filters-btn {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0.4rem;
+  padding: 0.35rem;
   background: white;
   border: 1px solid #e2e8f0;
   border-radius: 6px;
   color: #64748b;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.15s;
   flex-shrink: 0;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
 }
 
 .reset-filters-btn:hover:not(:disabled) {
@@ -188,7 +193,7 @@ export default {
 }
 
 .reset-filters-btn svg {
-  width: 18px;
-  height: 18px;
+  width: 16px;
+  height: 16px;
 }
 </style>
